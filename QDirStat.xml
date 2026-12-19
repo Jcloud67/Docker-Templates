@@ -18,7 +18,7 @@
   <Category>Productivity: Tools:</Category>
   <WebUI/>
   <TemplateURL>https://github.com/Jcloud67/Docker-Templates</TemplateURL>
-  <Icon>http://orig04.deviantart.net/3d19/f/2011/196/7/5/q_dir_by_veer1-d3ta2r4.png</Icon>
+  <Icon>https://raw.githubusercontent.com/Jcloud67/Docker-Templates/master/images/qdirstat-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <DateInstalled>1518758605</DateInstalled>

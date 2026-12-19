@@ -14,7 +14,7 @@
   <Category>Cloud: Other:</Category>
   <WebUI/>
   <TemplateURL>https://github.com/Jcloud67/Docker-Templates</TemplateURL>
-  <Icon>https://i.imgur.com/XiSQgV4.png</Icon>
+  <Icon>https://raw.githubusercontent.com/Jcloud67/Docker-Templates/master/images/sia-coin-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <DateInstalled>1525560903</DateInstalled>

@@ -31,7 +31,7 @@ StorjStat is a free community made tool for monitoring your Storj farming node(s
   <Category>Cloud: Tools: Other: Network:Other</Category>
   <WebUI/>
   <TemplateURL>https://github.com/Jcloud67/Docker-Templates</TemplateURL>
-  <Icon>http://i.imgur.com/hfyAiA4.png</Icon>
+  <Icon>https://raw.githubusercontent.com/Jcloud67/Docker-Templates/master/images/shared-hfyaia4-icon.png</Icon>
   <ExtraParams>--restart=always</ExtraParams>
   <PostArgs/>
   <DateInstalled>1524798166</DateInstalled>

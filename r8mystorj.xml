@@ -31,7 +31,7 @@ docker exec StorjMonitor storjshare status&#xD;
   <Category>Cloud: Tools: Other: Network:Other</Category>
   <WebUI/>
   <TemplateURL>https://github.com/Jcloud67/Docker-Templates</TemplateURL>
-  <Icon>http://i.imgur.com/hfyAiA4.png</Icon>
+  <Icon>https://raw.githubusercontent.com/Jcloud67/Docker-Templates/master/images/shared-hfyaia4-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <DateInstalled>1525159259</DateInstalled>
